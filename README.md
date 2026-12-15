@@ -1,139 +1,77 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=7ee787&height=120&section=header"/>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&pause=1000&color=7EE787&center=true&vCenter=true&width=1000&lines=HELLO%2C+My+Name+is+Jose+Villalba;I'm+from+Colombia+;I'm+Software+Developer+;Be+Welcome!)](https://git.io/typing-svg)
-
-<p align="center">
-<a href="https://github.com/Ashutosh00710/github-readme-activity-graph#gh-light-mode-only">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoseCarlosVP-20&bg_color=ffffff&color=7ee787&line=7ee787&point=b089ec&area=true&hide_border=true#gh-light-mode-only" width="100%">
-</a>
-<a href="https://github.com/Ashutosh00710/github-readme-activity-graph#gh-dark-mode-only">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoseCarlosVP-20&bg_color=0d1117&color=7ee787&line=7ee787&point=b089ec&area=true&hide_border=true#gh-dark-mode-only" width="100%">
-</a>
-
-<div align="center">  
- <a href="https://www#gh-dark-mode-only">
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=JoseCarlosVP-20&show_icons=true&count_private=true&hide_border=true&title_color=7ee787&icon_color=7ee787&text_color=c9d1d9&bg_color=0d1117#gh-dark-mode-only" alt="Jose Villalba github stats" /> 
- </a>
-  <a href="https://www#gh-dark-mode-only">
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseCarlosVP-20&layout=compact&hide_border=true&title_color=7ee787&text_color=7ee787&bg_color=0d1117#gh-dark-mode-only" />
- </a>
+<div align="center">
+  <a href="https://github.com/JoseCarlosVP-20">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg">
+      <img src="assets/profile-banner-dark.svg" alt="vim profile.yml - José Carlos Villalba, Back-end Developer. Backend, Cloud, Integrations" width="960">
+    </picture>
+  </a>
+  <br>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2600&pause=900&color=A277FF&center=true&vCenter=true&width=900&height=50&lines=Jos%C3%A9+Carlos+Villalba+%E2%80%94+Back-end+Developer;Backend+%7C+Cloud+%7C+Integrations;.NET+%E2%80%A2+NestJS+%E2%80%A2+Azure+%E2%80%A2+Twilio+%E2%80%A2+Firebase;Pagos+%E2%80%A2+3D+Secure+%E2%80%A2+Arquitectura+de+software" alt="Typing SVG" />
+  </a>
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=JoseCarlosVP-20&style=flat&color=a277ff&label=profile+views" alt="profile views" />
 </div>
 
-<div align="center">  
- <a href="https:www#gh-light-mode-only">
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=josecarlosvp-20&theme=buefy&show_icons=true#gh-light-mode-only" alt="Jose Villalba github stats" /> 
- </a>
-  <a href="https://www#gh-light-mode-only">
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseCarlosVP-20&theme=buefy&show_icons=true#gh-light-mode-only" />
- </a>
+---
+
+## `$ whoami`
+
+<div align="center">
+  <img src="assets/whoami.svg" alt="whoami --verbose: José Carlos Villalba, Back-end Developer, Sincelejo, Colombia" width="960">
 </div>
 
-<div align="center">    
- <a href="mailto:josecarlos.villalbap@gmail.com"> <img
-                src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"
-                target="_blank"></a>
-  <a href="https://www.linkedin.com/in/josevillalbap/" target="_blank"><img
-                src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-                style="border-radius: 30px" target="_blank"></a>
+---
+
+## `$ cat tech-stack.yaml`
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><code>cloud_infrastructure</code><br><sub><code>├─ stack</code></sub><br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" height="48" /><br><sub><code>╰─ aws · azure_functions</code></sub></td>
+    <td width="50%" valign="top"><code>databases</code><br><sub><code>├─ stack</code></sub><br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" height="48" /></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><code>ci_cd_tools</code><br><sub><code>├─ stack</code></sub><br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" height="48" /><br><sub><code>╰─ github · azure_devops · sonarqube</code></sub></td>
+    <td width="50%" valign="top"><code>integrations</code><br><sub><code>├─ stack</code></sub><br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" height="48" /><br><sub><code>╰─ twilio · whatsapp · 3d_secure · sendgrid</code></sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><code>languages_frameworks</code><br><sub><code>├─ stack</code></sub><br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" height="48" /></td>
+    <td width="50%" valign="top"><code>frontend</code><br><sub><code>├─ stack</code></sub><br><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="Sass" height="48" />&nbsp;<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" height="48" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><sub><code>status: ready · environment: production</code></sub></td>
+  </tr>
+</table>
+
+---
+
+## `$ ./skills --radar`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
+    <img src="assets/radar-dark.svg" alt="skills radar" width="380">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
+    <img src="assets/radar-langs-dark.svg" alt="languages radar" width="380">
+  </picture>
 </div>
 
-### Main skills:
+`signals: skills_radar · language_radar · status: healthy`
 
-<p align="left"> 
-  <a
-  href="https://www.w3schools.com/cs/"
-  target="_blank"
-  rel="noreferrer">
-  <img
-  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg"
-  alt="csharp"
-  width="40"
-  height="40"/>
-  </a>
-  <a
-  href="https://dotnet.microsoft.com/"
-  target="_blank"
-  rel="noreferrer">
-  <img
-  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg"
-  alt="dotnet"
-  width="40"
-  height="40"/>
-  </a>
-<a href="https://angular.io" target="_blank" rel="noreferrer"><img
-  src="https://angular.io/assets/images/logos/angular/angular.svg"
-  alt="angular"
-  width="40"
-  height="40"/>
-</a>
-  <a
-  href="https://azure.microsoft.com/en-in/"
-  target="_blank"
-  rel="noreferrer">
-  <img
-  src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg"
-  alt="azure"
-  width="40"
-  height="40"/>
-  </a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a>
-  <a
-  href="https://www.typescriptlang.org/"
-  target="_blank"
-  rel="noreferrer">
-  <img
-  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"
-  alt="typescript"
-  width="40"
-  height="40"/>
-  </a>
-  <a
-  href="https://www.w3.org/html/"
-  target="_blank"
-  rel="noreferrer">
-  <img
-  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-  alt="html5"
-  width="40"
-  height="40"/>
-  </a>
-  <a
-  href="https://www.w3schools.com/css/"
-  target="_blank"
-  rel="noreferrer">
-  <img
-  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-  alt="css3"
-  width="40"
-  height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  <a
-  href="https://git-scm.com/"
-  target="_blank"
-  rel="noreferrer">
-  <img
-  src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
-  alt="git"
-  width="40"
-  height="40"/>
-  </a>
-</p>
+---
 
-<hr>
+## `$ connect --socials`
 
-### Others skills:
+<div align="center">
+  <a href="mailto:josecarlos.villalbap@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%233d375e?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://www.linkedin.com/in/josevillalbap/"><img src="https://img.shields.io/badge/-LinkedIn-%236b4de6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/JoseCarlosVP-20"><img src="https://img.shields.io/badge/-GitHub-%2329263c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</div>
 
-<p align="left">
- <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://karma-runner.github.io/latest/index.html" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/karma.svg" alt="karma" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a>
-
-  </p>
-
-### Studying in this moment:
-
-<p align="left"> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
-<a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="mongodb" width="40" height="40"/> </a>
-</p>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=7ee787&height=120&section=footer"/>
+<div align="center"><sub>¡Bienvenido a mi perfil! · be welcome</sub></div>
